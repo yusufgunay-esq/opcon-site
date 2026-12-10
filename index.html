@@ -13,6 +13,7 @@
   <link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/opcon-site/tr/">
   <link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/opcon-site/">
   <link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#030407">
   <link rel="stylesheet" href="assets/style.css">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yusufgunay-esq.github.io/opcon-site/">
@@ -43,11 +44,13 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+
 <div class="wrap">
 
   <header class="top">
     <a href="./" aria-label="OPCON home"><img src="assets/logo/opcon-kelime.svg" alt="OPCON"></a>
-    <nav>
+    <nav aria-label="Main">
       <a href="#how">The room</a>
       <a href="#price">Price</a>
       <a href="#download">Download</a>
@@ -55,7 +58,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main">
 
     <section class="hero">
       <p class="eyebrow">Operational console</p>
@@ -72,7 +75,10 @@
     </section>
 
     <figure class="shot">
-      <img src="assets/screens/workspace.png" alt="OPCON with four agent sessions in a quad layout and the field report panel on the right" width="2400" height="1500">
+      <picture>
+        <source srcset="assets/screens/workspace.webp" type="image/webp" width="2000" height="1250">
+        <img src="assets/screens/workspace.png" alt="OPCON with four agent sessions in a quad layout and the field report panel on the right" width="2400" height="1500" fetchpriority="high" decoding="async">
+      </picture>
     </figure>
 
     <section class="section" id="how">
@@ -159,7 +165,7 @@
   <footer>
     <div class="row">
       <p>OPCON — © 2026 Yusuf Günay · Günay Studio. Proprietary software; licensed under the End User Licence Agreement.</p>
-      <nav>
+      <nav aria-label="Footer">
         <a href="https://github.com/yusufgunay-esq/opcon-site">Repository</a>
         <a href="mailto:yusufgunay@gmail.com">yusufgunay@gmail.com</a>
         <a href="tr/" hreflang="tr" lang="tr">Türkçe</a>

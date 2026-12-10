@@ -13,6 +13,7 @@
   <link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/opcon-site/">
   <link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/opcon-site/">
   <link rel="preload" href="../assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#030407">
   <link rel="stylesheet" href="../assets/style.css">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yusufgunay-esq.github.io/opcon-site/tr/">
@@ -44,11 +45,13 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">İçeriğe geç</a>
+
 <div class="wrap">
 
   <header class="top">
     <a href="./" aria-label="OPCON ana sayfa"><img src="../assets/logo/opcon-kelime.svg" alt="OPCON"></a>
-    <nav>
+    <nav aria-label="Ana menü">
       <a href="#oda">Oda</a>
       <a href="#fiyat">Fiyat</a>
       <a href="#indir">İndir</a>
@@ -56,7 +59,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main">
 
     <section class="hero">
       <p class="eyebrow">Operasyon konsolu</p>
@@ -73,7 +76,10 @@
     </section>
 
     <figure class="shot">
-      <img src="../assets/screens/workspace.png" alt="OPCON: dört ajan oturumu dört panelli düzende, sağda saha raporu" width="2400" height="1500">
+      <picture>
+        <source srcset="../assets/screens/workspace.webp" type="image/webp" width="2000" height="1250">
+        <img src="../assets/screens/workspace.png" alt="OPCON: dört ajan oturumu dört panelli düzende, sağda saha raporu" width="2400" height="1500" fetchpriority="high" decoding="async">
+      </picture>
     </figure>
 
     <section class="section" id="oda">
@@ -160,7 +166,7 @@
   <footer>
     <div class="row">
       <p>OPCON — © 2026 Yusuf Günay · Günay Studio. Tescilli yazılım; Son Kullanıcı Lisans Sözleşmesi ile lisanslanır.</p>
-      <nav>
+      <nav aria-label="Alt bilgi">
         <a href="https://github.com/yusufgunay-esq/opcon-site">Depo</a>
         <a href="mailto:yusufgunay@gmail.com">yusufgunay@gmail.com</a>
         <a href="../" hreflang="en" lang="en">English</a>
