@@ -1,0 +1,22 @@
+# OPCON
+
+> OPCON is a native Windows and macOS console for terminal coding agents. It runs one, two or four agent sessions side by side as real terminals, gives each one a role that sets its tool permissions, indexes every session on the machine so it can be searched, and can be opened from a phone on the same network. The user brings their own model API key; it is encrypted with the operating system's store (DPAPI on Windows, Keychain on macOS) and never leaves the machine. There is no account and no telemetry. Seven days of the full product are free; after that a one-time licence costs USD 39.
+
+## Facts
+
+- Platform: Windows 10/11 and macOS. Built with Rust and Tauri v2, not a bundled browser application.
+- Installer: about 12 MB, no separate runtime to install.
+- Price: USD 39 once, after a seven-day full trial. Updates included. Turkey: TRY 549.
+- Licence: proprietary, per person, all of that person's computers. Offline licence key; no sign-in.
+- Privacy: API keys are encrypted on the device. The only network traffic is to the model provider the user chooses.
+- Not for: people who run a single agent, or who want a hosted cloud IDE.
+
+## Pages
+
+- [Home (English)](https://yusufgunay-esq.github.io/opcon-site/): what it is, the three things it does, price, download.
+- [Türkçe](https://yusufgunay-esq.github.io/opcon-site/tr/): Turkish version of the same page.
+- [Releases](https://github.com/yusufgunay-esq/opcon-site/releases/latest): installers and release notes.
+
+## Contact
+
+yusufgunay@gmail.com
