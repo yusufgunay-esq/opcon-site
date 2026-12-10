@@ -15,7 +15,7 @@
 
 - [Home (English)](https://yusufgunay-esq.github.io/opcon-site/): what it is, the three things it does, price, download.
 - [Türkçe](https://yusufgunay-esq.github.io/opcon-site/tr/): Turkish version of the same page.
-- [Releases](https://github.com/yusufgunay-esq/opcon-site/releases/latest): installers and release notes.
+- [Repository](https://github.com/yusufgunay-esq/opcon-site): the site source. Installers appear in Releases once the Windows build is code-signed.
 
 ## Contact
 
