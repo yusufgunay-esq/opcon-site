@@ -148,7 +148,9 @@ h1 {
   color: var(--paper);
   text-wrap: balance;
 }
-h1 em { font-style: normal; color: var(--cyan); }
+/* The highlighted phrase is one thought; letting it split after "tek" or "one"
+   leaves an adjective stranded at the end of a line. */
+h1 em { font-style: normal; color: var(--cyan); white-space: nowrap; }
 
 .lede {
   margin: 1.375rem 0 0;
@@ -320,6 +322,7 @@ footer nav a:hover { color: var(--paper); text-decoration: none; background: rgb
   .top nav { order: 3; inline-size: 100%; flex-wrap: wrap; justify-content: space-between; gap: 0.1rem; }
   .top nav a { padding-inline: 0.4rem; }
   .cta .btn { inline-size: 100%; }
+  h1 em { white-space: normal; }
   .grid { grid-template-columns: 1fr; }
   .roles { grid-template-columns: 1fr; }
   .role { border-inline-start: 0; padding-inline: 0; }
