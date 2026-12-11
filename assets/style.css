@@ -222,7 +222,7 @@ h1 em { font-style: normal; color: var(--cyan); }
   margin: 1rem 0 0;
   font: 600 var(--step-4) / 1.18 var(--sans);
   letter-spacing: -0.02em; color: var(--paper); text-wrap: balance;
-  max-inline-size: 24ch;
+  max-inline-size: 30ch;
 }
 .section p.sub {
   margin: 0.875rem 0 0; max-inline-size: 58ch;
