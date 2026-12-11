@@ -32,6 +32,8 @@ Not a chat window. A command room: every agent gets a pane, a role, and a state 
 | **Search what was said** | Every session is indexed on the machine — by project, by model, by what changed. |
 | **Quiet by nature** | Native Rust + Tauri, not a browser tab on top of a browser. It goes quiet when minimised and comes back with your tabs. |
 
+**The role sets the permission, not your mood.** Four seats: *Operator* (reads, writes, runs, tests), *Chief* (plans, issues the mission orders), *Architect* (designs the structure), and *Audit* (read-only — Edit, Write and Bash are blocked by policy).
+
 ## Price
 
 **Seven days, the whole product, free.** After that a licence is **$39 once** (Türkiye ₺549) —
