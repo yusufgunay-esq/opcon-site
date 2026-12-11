@@ -51,7 +51,7 @@
   <header class="top">
     <a href="./" aria-label="OPCON home"><img src="assets/logo/opcon-kelime.svg" alt="OPCON"></a>
     <nav aria-label="Main">
-      <a href="#how">The room</a>
+      <a href="#room">The room</a>
       <a href="#price">Price</a>
       <a href="#download">Download</a>
       <a href="tr/" hreflang="tr" lang="tr">Türkçe</a>
@@ -61,17 +61,27 @@
   <main id="main">
 
     <section class="hero">
-      <p class="eyebrow">Operational console</p>
-      <h1>Every coding agent you run, in <em>one quiet room</em>.</h1>
-      <p class="lede">
-        Four agents side by side in a real terminal. Roles that decide what each one may touch.
-        A history you can search. And a phone, so the one that is waiting for you does not wait until you are back at the desk.
-      </p>
-      <div class="cta">
-        <a class="btn primary" href="https://github.com/yusufgunay-esq/opcon-site/releases/latest">Download for Windows <small>7-day trial</small></a>
-        <a class="btn" href="#price">Buy a licence — $39</a>
+      <div>
+        <p class="eyebrow">Operational console</p>
+        <h1>Every coding agent you run, in <em>one quiet room</em>.</h1>
+        <p class="lede">
+          Four agents side by side in a real terminal. Roles that decide what each one may touch.
+          A history you can search. And a phone, so the one that is waiting for you does not wait
+          until you are back at the desk.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/yusufgunay-esq/opcon-site/releases/latest">Download for Windows <small>7-day trial</small></a>
+          <a class="btn" href="#price">Buy a licence — $39</a>
+        </div>
+        <p class="note">Bring your own key; it is encrypted on your machine and never sent to us. No account, no telemetry.</p>
       </div>
-      <p class="note">Native Rust + Tauri, about 12 MB. Bring your own key; keys are encrypted on your machine and never sent to us. No account, no telemetry.</p>
+
+      <ul class="side-facts">
+        <li><b>Native Rust + Tauri</b><span>About 12 MB. Not a second browser wearing a window.</span></li>
+        <li><b>Your key, your machine</b><span>Sealed with DPAPI on Windows, Keychain on macOS.</span></li>
+        <li><b>No account</b><span>No sign-in, no cloud holding your work.</span></li>
+        <li><b>Windows 10 and 11</b><span>macOS follows, after its own signing.</span></li>
+      </ul>
     </section>
 
     <figure class="shot">
@@ -83,21 +93,21 @@
       <figcaption>Four agents in a quad layout; the right panel is the field report.</figcaption>
     </figure>
 
-    <section class="section" id="how">
-      <p class="eyebrow">The room</p>
-      <h2>Built for the moment your terminal becomes a maze of tabs.</h2>
-      <p class="sub">Not a chat window. A command room: every agent has a pane, a role, and a state you can read at a glance.</p>
+    <section class="section" id="room">
+      <p class="num"><b>01</b> The room</p>
+      <h2>Not a chat window. A command room.</h2>
+      <p class="sub">Every agent gets a pane, a state you can read at a glance, and a rule about what it may touch.</p>
 
       <div class="grid">
         <div class="card">
           <span class="k">Field</span>
           <h3>See all of them</h3>
-          <p>One, two or four panes, each a real terminal with its own session. The active pane paints live; the others batch their output so four agents do not cost four times the CPU.</p>
+          <p>One, two or four panes, each a real terminal with its own session. The active pane paints live; the others batch their output, so four agents do not cost four times the CPU.</p>
         </div>
         <div class="card">
           <span class="k">Signal</span>
           <h3>Know who is waiting</h3>
-          <p>An agent that stops to ask something raises <b>Needs you</b> and a marker on its tab. You answer the one that is blocked instead of polling the other three.</p>
+          <p>An agent that stops to ask something raises <b>Needs you</b> and a marker on its tab. You answer the blocked one instead of polling the other three.</p>
         </div>
         <div class="card">
           <span class="k">Reach</span>
@@ -105,14 +115,14 @@
           <p>The same console opens on your phone over your own network, with the same panes. Start a session at the desk, answer it from the sofa.</p>
         </div>
         <div class="card">
-          <span class="k">Roles</span>
-          <h3>Set what each one may touch</h3>
-          <p>Architect plans and never writes. Agent writes. Audit reads only. Control issues the mission orders. The role sets the tool permissions, not your mood.</p>
-        </div>
-        <div class="card">
           <span class="k">Memory</span>
           <h3>Search what was already said</h3>
           <p>Every session is indexed on the machine — by project, by model, by what changed. Finding the answer from three weeks ago does not mean scrolling.</p>
+        </div>
+        <div class="card">
+          <span class="k">Branch</span>
+          <h3>Work apart, merge when it holds</h3>
+          <p>A session can start in its own git worktree. Closing the tab offers take into main, keep the branch, or discard; a conflict aborts the merge and leaves both trees untouched.</p>
         </div>
         <div class="card">
           <span class="k">Quiet</span>
@@ -122,8 +132,37 @@
       </div>
     </section>
 
+    <section class="section" id="roles">
+      <p class="num"><b>02</b> Roles</p>
+      <h2>The role sets the permission, not your mood.</h2>
+      <p class="sub">Four seats in the room. Each carries its own tool policy, so a reviewing agent cannot quietly start editing.</p>
+
+      <div class="roles">
+        <div class="role">
+          <span class="k">Operator</span>
+          <h3>The working agent</h3>
+          <p>Reads, writes, runs and tests. The default seat, with every tool it needs.</p>
+        </div>
+        <div class="role">
+          <span class="k">Chief</span>
+          <h3>Commander</h3>
+          <p>Plans the work and issues the mission orders; writes when the job needs it.</p>
+        </div>
+        <div class="role">
+          <span class="k">Architect</span>
+          <h3>Path</h3>
+          <p>Designs the structure before anyone builds on it. Full tools, used to decide rather than to churn.</p>
+        </div>
+        <div class="role audit">
+          <span class="k">Audit</span>
+          <h3>Read only</h3>
+          <p>Edit, Write and Bash are blocked by policy, not by hope. It can look and report, and that is all.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="price">
-      <p class="eyebrow">Price</p>
+      <p class="num"><b>03</b> Price</p>
       <h2>Seven days, the whole product. Then once.</h2>
       <p class="sub">You already pay for the models. OPCON is the room they work in — bought once, not rented.</p>
 
@@ -152,7 +191,7 @@
     </section>
 
     <section class="section" id="download">
-      <p class="eyebrow">Download</p>
+      <p class="num"><b>04</b> Download</p>
       <h2>Run it for seven days before you pay anything.</h2>
       <p class="sub">The trial is the full application. When the seven days are up it asks for a key; nothing you made is taken away.</p>
       <div class="cta">

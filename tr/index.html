@@ -62,17 +62,26 @@
   <main id="main">
 
     <section class="hero">
-      <p class="eyebrow">Operasyon konsolu</p>
-      <h1>Çalıştırdığın her kod ajanı, <em>tek sakin odada</em>.</h1>
-      <p class="lede">
-        Dört ajan gerçek bir terminalde yan yana. Her birinin neye dokunabileceğini belirleyen roller.
-        Aranabilir bir geçmiş. Ve telefon: masaya dönene kadar beklemek zorunda olmayan bir cevap.
-      </p>
-      <div class="cta">
-        <a class="btn primary" href="https://github.com/yusufgunay-esq/opcon-site/releases/latest">Windows için indir <small>7 gün deneme</small></a>
-        <a class="btn" href="#fiyat">Lisans al — 39 $</a>
+      <div>
+        <p class="eyebrow">Operasyon konsolu</p>
+        <h1>Çalıştırdığın her kod ajanı, <em>tek sakin odada</em>.</h1>
+        <p class="lede">
+          Dört ajan gerçek bir terminalde yan yana. Her birinin neye dokunabileceğini belirleyen roller.
+          Aranabilir bir geçmiş. Ve telefon: masaya dönene kadar beklemek zorunda olmayan cevap.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="https://github.com/yusufgunay-esq/opcon-site/releases/latest">Windows için indir <small>7 gün deneme</small></a>
+          <a class="btn" href="#fiyat">Lisans al — 39 $</a>
+        </div>
+        <p class="note">Anahtarını kendin getirirsin; makinede şifreli durur, bize hiç gitmez. Hesap yok, telemetri yok.</p>
       </div>
-      <p class="note">Yerel Rust + Tauri, yaklaşık 12 MB. Anahtarını kendin getirirsin; makinede şifreli durur, bize hiç gitmez. Hesap yok, telemetri yok.</p>
+
+      <ul class="side-facts">
+        <li><b>Yerel Rust + Tauri</b><span>Yaklaşık 12 MB. Pencere giymiş ikinci bir tarayıcı değil.</span></li>
+        <li><b>Anahtar senin makinende</b><span>Windows'ta DPAPI, macOS'te Keychain ile mühürlü.</span></li>
+        <li><b>Hesap yok</b><span>Giriş yok, işini tutan bir bulut yok.</span></li>
+        <li><b>Windows 10 ve 11</b><span>macOS, kendi imzasından sonra geliyor.</span></li>
+      </ul>
     </section>
 
     <figure class="shot">
@@ -85,9 +94,9 @@
     </figure>
 
     <section class="section" id="oda">
-      <p class="eyebrow">Oda</p>
-      <h2>Terminalin sekme labirentine döndüğü an için.</h2>
-      <p class="sub">Bir sohbet penceresi değil. Bir komuta odası: her ajanın bir paneli, bir rolü ve bir bakışta okunan bir durumu var.</p>
+      <p class="num"><b>01</b> Oda</p>
+      <h2>Sohbet penceresi değil. Komuta odası.</h2>
+      <p class="sub">Her ajanın bir paneli, bir bakışta okunan bir durumu ve neye dokunabileceğine dair bir kuralı var.</p>
 
       <div class="grid">
         <div class="card">
@@ -106,14 +115,14 @@
           <p>Aynı konsol kendi ağında telefonunda açılır, aynı panellerle. Oturumu masada başlat, kanepede cevapla.</p>
         </div>
         <div class="card">
-          <span class="k">Roller</span>
-          <h3>Neye dokunacağını sen belirle</h3>
-          <p>Mimar planlar, yazmaz. Ajan yazar. Denetçi yalnız okur. Kontrol görev emrini verir. Yetkiyi ruh hâlin değil, rol belirler.</p>
-        </div>
-        <div class="card">
           <span class="k">Hafıza</span>
           <h3>Söylenmişi ara</h3>
           <p>Her oturum makinede dizinlenir: projeye göre, modele göre, neyin değiştiğine göre. Üç hafta önceki cevabı bulmak kaydırmak değildir.</p>
+        </div>
+        <div class="card">
+          <span class="k">Dal</span>
+          <h3>Ayrı çalış, sağlamken birleştir</h3>
+          <p>Bir oturum kendi git worktree'sinde başlayabilir. Sekmeyi kapatırken ana dala al, dalı sakla ya da vazgeç; çakışma birleştirmeyi iptal eder, iki ağaç da dokunulmadan kalır.</p>
         </div>
         <div class="card">
           <span class="k">Sessizlik</span>
@@ -123,8 +132,37 @@
       </div>
     </section>
 
+    <section class="section" id="roller">
+      <p class="num"><b>02</b> Roller</p>
+      <h2>Yetkiyi ruh hâlin değil, rol belirler.</h2>
+      <p class="sub">Odada dört koltuk var. Her birinin kendi araç politikası var; böylece denetleyen ajan sessizce yazmaya başlayamaz.</p>
+
+      <div class="roles">
+        <div class="role">
+          <span class="k">Operator</span>
+          <h3>Çalışan ajan</h3>
+          <p>Okur, yazar, çalıştırır, test eder. Varsayılan koltuk; ihtiyacı olan her araç onda.</p>
+        </div>
+        <div class="role">
+          <span class="k">Chief</span>
+          <h3>Komutan</h3>
+          <p>İşi planlar ve görev emirlerini verir; iş gerektiriyorsa yazar.</p>
+        </div>
+        <div class="role">
+          <span class="k">Architect</span>
+          <h3>Yol</h3>
+          <p>Üstüne bir şey kurulmadan önce yapıyı tasarlar. Araçları tam, ama karar vermek için kullanır.</p>
+        </div>
+        <div class="role audit">
+          <span class="k">Audit</span>
+          <h3>Yalnız okur</h3>
+          <p>Edit, Write ve Bash politikayla kapalı; umutla değil. Bakar ve raporlar, o kadar.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="fiyat">
-      <p class="eyebrow">Fiyat</p>
+      <p class="num"><b>03</b> Fiyat</p>
       <h2>Yedi gün ürünün tamamı. Sonra bir kez.</h2>
       <p class="sub">Modellerin parasını zaten ödüyorsun. OPCON onların çalıştığı oda: kiralanmaz, bir kez alınır.</p>
 
@@ -153,7 +191,7 @@
     </section>
 
     <section class="section" id="indir">
-      <p class="eyebrow">İndir</p>
+      <p class="num"><b>04</b> İndir</p>
       <h2>Ödeme yapmadan yedi gün dene.</h2>
       <p class="sub">Deneme uygulamanın tamamıdır. Yedi gün bitince anahtar sorar; yaptıklarından hiçbir şey elinden alınmaz.</p>
       <div class="cta">
